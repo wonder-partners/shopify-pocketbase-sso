@@ -57,20 +57,30 @@ cd shopify
 shopify app config link
 ```
 
-In the generated `shopify.app.toml`, update these values with your URLs. Keep the other generated settings, including `client_id`:
+In the generated `shopify.app.toml`, set `application_url`, `embedded`, `[access_scopes]` and `[customer_authentication]` with your URLs. Keep the other generated settings, including `client_id`, `[auth]` and `[webhooks]`. The result should look like this:
 
 ```toml
+client_id = "<your Client ID>"
+name = "My App"
 application_url = "https://my-frontend.example"
 embedded = false
 
 [access_scopes]
 scopes = "customer_read_customers"
 
+[auth]
+redirect_urls = []
+
+[webhooks]
+api_version = "2026-10"
+
 [customer_authentication]
 redirect_uris = ["https://my-frontend.example/redirect.html"]
 ```
 
-Edit existing entries rather than adding duplicate sections. The callback belongs in [`customer_authentication.redirect_uris`](https://shopify.dev/docs/apps/build/cli-for-apps/app-configuration#customer_authentication), not in the dashboard's installation redirect field.
+`[auth]` and `[webhooks]` are required by the CLI even though this library does not use them, and `shopify app deploy` fails with `[auth]: Required` or `[webhooks]: Required` if either section is missing. `auth.redirect_urls` lists the Admin API OAuth install callbacks. An empty list is valid here. `webhooks.api_version` only sets the payload format of webhook subscriptions, and this app has none, so keep the generated value or use any supported version.
+
+Edit existing entries rather than adding duplicate sections. The callback belongs in [`customer_authentication.redirect_uris`](https://shopify.dev/docs/apps/build/cli-for-apps/app-configuration#customer_authentication), not in `auth.redirect_urls` or the dashboard's installation redirect field.
 
 Publish the configuration from this folder:
 
