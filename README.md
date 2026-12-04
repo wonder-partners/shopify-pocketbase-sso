@@ -13,7 +13,7 @@ You need:
 
 The steps below add two sign-in pages to your PocketBase server. Everything runs on the same HTTPS address. Replace the example domains with yours throughout the guide.
 
-Tested with PocketBase `0.40.5` and Go `1.27.3`.
+Tested with PocketBase `0.40.6` and Go `1.27.4`.
 
 ## 1. Prepare your store and URLs
 
@@ -201,7 +201,7 @@ The first page checks for an existing Shopify session on load and when the custo
   <a id="login" hidden>Sign in with Shopify</a>
 
   <script type="module">
-    import PocketBase from 'https://cdn.jsdelivr.net/npm/pocketbase@0.28.1/dist/pocketbase.es.mjs';
+    import PocketBase from 'https://cdn.jsdelivr.net/npm/pocketbase@0.29.0/dist/pocketbase.es.mjs';
 
     const pb = new PocketBase(location.origin);
     const redirectURL = new URL('/redirect.html', location.origin).href;
@@ -274,7 +274,7 @@ The first page checks for an existing Shopify session on load and when the custo
   <a href="/index.html">Return to sign in</a>
 
   <script type="module">
-    import PocketBase from 'https://cdn.jsdelivr.net/npm/pocketbase@0.28.1/dist/pocketbase.es.mjs';
+    import PocketBase from 'https://cdn.jsdelivr.net/npm/pocketbase@0.29.0/dist/pocketbase.es.mjs';
 
     const pb = new PocketBase(location.origin);
     const redirectURL = new URL('/redirect.html', location.origin).href;

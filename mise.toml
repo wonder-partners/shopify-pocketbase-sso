@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.4"
-node = "24.14.1"
+node = "24.23.0"
 
 [tasks.setup]
 description = "Install Go modules and the pinned JavaScript test SDK in tests/sdk"
@@ -33,7 +33,7 @@ run = "node --check tests/sdk/oauth.test.mjs"
 
 [tasks."check:vuln"]
 description = "Check reachable Go vulnerabilities"
-run = "go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./..."
+run = "go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./..."
 
 [tasks.check]
 description = "Run tests, formatting, static analysis, build and syntax checks"
