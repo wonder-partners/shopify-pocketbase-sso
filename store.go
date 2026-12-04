@@ -15,8 +15,8 @@ import (
 	"strings"
 	"time"
 
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/router"
 	"github.com/coreos/go-oidc/v3/oidc"
-	"github.com/pocketbase/pocketbase/tools/router"
 	"golang.org/x/oauth2"
 )
 

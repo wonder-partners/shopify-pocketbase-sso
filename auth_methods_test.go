@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
 )
 
 func TestShopifyAuthMethodsApplyFieldsAfterEndpointRewrite(t *testing.T) {

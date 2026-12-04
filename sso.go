@@ -5,7 +5,7 @@ import (
 	"errors"
 	"net/url"
 
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // Service connects one Shopify store to one PocketBase auth collection.

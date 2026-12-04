@@ -13,7 +13,7 @@ You need:
 
 The steps below add two sign-in pages to your PocketBase server. Everything runs on the same HTTPS address. Replace the example domains with yours throughout the guide.
 
-Tested with PocketBase `0.40.6` and Go `1.27.4`.
+Tested with PocketBase `0.43.0` and Go `1.27.4`.
 
 ## 1. Prepare your store and URLs
 
@@ -149,9 +149,9 @@ import (
     "os"
 
     shopifysso "github.com/wonder-partners/shopify-pocketbase-sso"
-    "github.com/pocketbase/pocketbase"
-    "github.com/pocketbase/pocketbase/apis"
-    "github.com/pocketbase/pocketbase/core"
+    "ganigeorgiev.com/pocketbase/pocketbase"
+    "ganigeorgiev.com/pocketbase/pocketbase/apis"
+    "ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 func main() {
