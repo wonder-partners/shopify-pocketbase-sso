@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pocketbase/pocketbase/tools/router"
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/router"
 	"github.com/wonder-partners/shopify-pocketbase-sso/internal/mockstore"
 	"golang.org/x/oauth2"
 )

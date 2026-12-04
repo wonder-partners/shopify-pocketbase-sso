@@ -1,8 +1,8 @@
 package shopifysso
 
 import (
-	"github.com/pocketbase/pocketbase/core"
-	"github.com/pocketbase/pocketbase/tools/routine"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/routine"
 )
 
 func deferShopifyAuthAlert(e *core.MailerRecordEvent) error {
